@@ -565,13 +565,13 @@ export const testimonialsList = [
 export const teamMembers = [
   {
     id: 'damilola',
-    name: 'Engr. Damilola Olatunji',
+    name: 'Engr. Anita Doofan Terkimbi',
     role: 'Co-Founder & Chief Executive Officer',
     credentials: 'B.Eng Civil Engineering (Unilag) · MSc Urban Systems (Imperial)',
     bio: '12+ years directing municipal infrastructure evaluations, public works contracts, and urban asset rehabilitation across Lagos and southwestern Nigeria.',
     location: 'Lagos, Nigeria',
-    avatarInitials: 'DO',
-    image: damilolaImg,
+    avatarInitials: 'AT',
+    image: folashadeImg,
     tags: ['Urban Governance', 'Infrastructure Policy', 'Civil Engineering'],
   },
   {
@@ -587,13 +587,13 @@ export const teamMembers = [
   },
   {
     id: 'folashade',
-    name: 'Folashade Balogun',
+    name: 'Damilola Olatunji',
     role: 'Head of Product & Municipal Operations',
     credentials: 'B.Sc Systems Engineering (FUTA) · PMP Certified',
     bio: 'Seasoned civic-tech operator who has deployed field reporting systems and operational dispatch workflows for public agencies and urban service providers.',
     location: 'Abuja, Nigeria',
-    avatarInitials: 'FB',
-    image: folashadeImg,
+    avatarInitials: 'DO',
+    image: damilolaImg,
     tags: ['GovTech', 'Product Operations', 'Field Workflows'],
   },
   {
